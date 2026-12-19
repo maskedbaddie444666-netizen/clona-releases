@@ -2,7 +2,7 @@
 
 [Nejnovější vydání](https://github.com/maskedbaddie444666-netizen/clona-releases/releases/latest) · [Všechna vydání](https://github.com/maskedbaddie444666-netizen/clona-releases/releases)
 
-Tady najdete instalační soubory a informace o vydáních. U zvolené verze stáhněte soubor **.apk**. První verze s aktualizacemi přímo v aplikaci je [beta 29 pro Android 10 a novější](https://github.com/maskedbaddie444666-netizen/clona-releases/releases/download/v29/Clona-29.apk). Archiv označený GitHubem jako „Source code“ obsahuje pouze tento přehled.
+Tady najdete instalační soubory a informace o vydáních. U zvolené verze stáhněte soubor **.apk**. **Betu 29 zatím neinstalujte.** Na Androidu nemusí jít dokončit stažení aktualizace. Pokud ji už máte, ponechte ji nainstalovanou. Opravu bude možné nainstalovat ručně přes stávající Clonu. Archiv označený GitHubem jako „Source code“ obsahuje pouze tento přehled.
 
 ## První aktualizace
 
